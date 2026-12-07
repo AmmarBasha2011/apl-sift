@@ -1,0 +1,20 @@
+{
+  "name": "sift",
+  "package": "Sift",
+  "version": "1.0.0",
+  "title": "مكتبة sift — مكتبة sift للغة APL للغة APL",
+  "description": "مكتبة sift للغة APL. كلمات عربية للغة APL تلف حزمة sift.",
+  "entry": "sift_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Sift"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sift"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sift"
+}
